@@ -1,5 +1,5 @@
 # Chapter 1: Introduction to Containers and Docker
-Containers offer the benefits of isolation, portability, agility, scalability, and control across the whole application lifecycle workflow. The most important benefit is the environment’s isolation provided between Dev and Ops.
+Containers offer the benefits of isolation, portability, agility, scalability, and control across the whole application lifecycle workflow. The most important benefit is the environment’s isolation provided betw![alt](url)een Dev and Ops.
 
 Docker is an open-source project for automating the deployment of applications as portable, self-sufficient containers that can run on the cloud or on-premises.
 
@@ -365,7 +365,8 @@ Base on the the specifications for the application, along with the development c
 **eShopOnContainers: A reference application for microservices deployed using containers**
 The application consists of multiple subsystems, including several store UI front ends (a Web application and a native mobile app), along with the back-end microservices and containers for all the required server-side operations with several API Gateways as consolidated entry points to the internal microservices.
 
-![The eShopOnContainers reference application architecture](https://raw.githubusercontent.com/nttrungit90/eShopOnContainers/main/document/The%20eShopOnContainers%20reference%20application%20architecture.png)
+![The eShopOnContainers reference application architecture](https://raw.githubusercontent.com/nttrungit90/eshop-java/refs/heads/main/project-docs/book/The%20eShopOnContainers%20reference%20application%20architecture.png)
+
 
 The above diagram shows that Mobile and SPA clients communicate to single API gateway endpoints, that then communicate to microservices. Traditional web clients communicate to MVC microservice, that communicates to microservices through the API gateway.
 
